@@ -1,7 +1,7 @@
 /// Source of `DEFAULT_PQ_ACCOUNT_CODE`, the code of the default account contract.
 ///
-/// Clients run this code for `DEFAULT_PQ_ACCOUNT_DELEGATE`. It is never deployed, so the object has no constructor:
-/// its code is the runtime code. `address()` is the account. `KEYSTORE` is a linker symbol, which is replaced with the
+/// It is deployed at `DEFAULT_PQ_ACCOUNT_CONTRACT`, and clients run it for `DEFAULT_PQ_ACCOUNT_DELEGATE`, its alias. The
+/// object has no constructor: its code is the runtime code. `address()` is the account. `KEYSTORE` is a linker symbol, which is replaced with the
 /// address of the keystore.
 ///
 /// It is written in Yul because Solidity cannot emit the frame instructions, `SETSELFDELEGATE` and `VOUCH`.
